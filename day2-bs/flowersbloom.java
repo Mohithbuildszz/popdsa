@@ -3,7 +3,6 @@ import java.util.*;
 
 public class flowersbloom {
 
-    // Find maximum blooming day
     static int max(int[] bloomDay) {
         int maximum = bloomDay[0];
 

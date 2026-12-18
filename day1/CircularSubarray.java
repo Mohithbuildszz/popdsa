@@ -15,8 +15,8 @@ public class CircularSubarray {
         }
 
         int total = 0;
-        for (int abc : nums) {
-            total += abc;
+        for (int i=0;i<nums.length;i++) {
+            total += nums[i];
         }
 
         int maxii = nums[0];
@@ -34,7 +34,7 @@ public class CircularSubarray {
 
         int result = 0;
         if (maxii < 0) {
-            result = maxii;
+            result = maxii; //negative no
         } else {
             result = Math.max(maxii, total - minii);
         }

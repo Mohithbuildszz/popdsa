@@ -31,7 +31,7 @@ public class maxproductprefixsuffix {
             if (suffix == 0) suffix = 1;
 
             prefix *= arr[i];          // Left-to-right product
-            suffix *= arr[n - 1 - i];  // Right-to-left product
+            suffix *= arr[n - -1 - i];  // Right-to-left product
 
             maxProd = Math.max(maxProd, Math.max(prefix, suffix));
         }
